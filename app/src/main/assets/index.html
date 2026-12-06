@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AARU AI</title>
+<style>
+body {
+  background: #06152f;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding: 25px;
+}
+h1 {
+  color: #35d9ff;
+  font-size: 38px;
+  text-shadow: 0 0 15px #00cfff;
+}
+.avatar {
+  width: 210px;
+  height: 210px;
+  margin: 35px auto;
+  border: 3px solid #24dfff;
+  border-radius: 50%;
+  box-shadow: 0 0 35px #00bfff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100px;
+}
+button {
+  background: #00bfff;
+  color: white;
+  border: 0;
+  border-radius: 30px;
+  padding: 16px 30px;
+  font-size: 19px;
+  margin: 10px;
+}
+</style>
+</head>
+<body>
+
+<h1>AARU AI</h1>
+<p>तुमची मराठी स्मार्ट असिस्टंट</p>
+
+<div class="avatar">👩🏻‍💻</div>
+
+<h3 id="msg">नमस्कार! मी आरू आहे.</h3>
+
+<button onclick="speak()">🔊 आरूशी बोला</button>
+
+<script>
+function speak() {
+  let text = "नमस्कार! मी आरू आहे. तुमचे स्वागत आहे.";
+  document.getElementById("msg").innerText = text;
+  let voice = new SpeechSynthesisUtterance(text);
+  voice.lang = "mr-IN";
+  speechSynthesis.speak(voice);
+}
+</script>
+
+</body>
+</html>
