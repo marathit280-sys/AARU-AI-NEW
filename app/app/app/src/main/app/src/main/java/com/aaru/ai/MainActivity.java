@@ -13,10 +13,12 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
 
         WebView web = new WebView(this);
+
         WebSettings settings = web.getSettings();
         settings.setJavaScriptEnabled(true);
 
         web.setWebViewClient(new WebViewClient());
+
         web.loadUrl("file:///android_asset/index.html");
 
         setContentView(web);
