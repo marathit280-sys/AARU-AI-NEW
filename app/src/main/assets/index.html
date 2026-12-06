@@ -6,7 +6,7 @@
 <title>AARU AI</title>
 <style>
 body {
-  background: #06152f;
+  background: radial-gradient(circle, #123b68, #061329);
   color: white;
   text-align: center;
   font-family: Arial;
@@ -41,16 +41,11 @@ button {
 </style>
 </head>
 <body>
-
 <h1>AARU AI</h1>
 <p>तुमची मराठी स्मार्ट असिस्टंट</p>
-
 <div class="avatar">👩🏻‍💻</div>
-
 <h3 id="msg">नमस्कार! मी आरू आहे.</h3>
-
-<button onclick="speak()">🔊 आरूशी बोला</button>
-
+<button onclick="speak()">🔊 आरूचा आवाज</button>
 <script>
 function speak() {
   let text = "नमस्कार! मी आरू आहे. तुमचे स्वागत आहे.";
@@ -60,6 +55,5 @@ function speak() {
   speechSynthesis.speak(voice);
 }
 </script>
-
 </body>
 </html>
